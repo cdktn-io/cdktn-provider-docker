@@ -4,7 +4,9 @@
 
 ### DataDockerContainers <a name="DataDockerContainers" id="@cdktn/provider-docker.dataDockerContainers.DataDockerContainers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/data-sources/containers docker_containers}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/data-sources/containers | docker_containers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-docker.dataDockerContainers.DataDockerContainers.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataDockerContainers to im
 
 The id of the existing DataDockerContainers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/data-sources/containers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/data-sources/containers#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -785,6 +787,8 @@ DataDockerContainersContainers.builder()
 
 ### DataDockerContainersContainersList <a name="DataDockerContainersContainersList" id="@cdktn/provider-docker.dataDockerContainers.DataDockerContainersContainersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-docker.dataDockerContainers.DataDockerContainersContainersList.Initializer"></a>
 
 ```java
@@ -933,6 +937,8 @@ public java.lang.String getFqn();
 
 
 ### DataDockerContainersContainersOutputReference <a name="DataDockerContainersContainersOutputReference" id="@cdktn/provider-docker.dataDockerContainers.DataDockerContainersContainersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-docker.dataDockerContainers.DataDockerContainersContainersOutputReference.Initializer"></a>
 
