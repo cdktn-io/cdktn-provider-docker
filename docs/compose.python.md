@@ -4,7 +4,9 @@
 
 ### Compose <a name="Compose" id="@cdktn/provider-docker.compose.Compose"></a>
 
-Represents a {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose docker_compose}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose | docker_compose}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-docker.compose.Compose.Initializer"></a>
 
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 One or more Compose file paths, equivalent to repeating the `-f` flag with `docker compose`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#config_paths Compose#config_paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#config_paths | Compose#config_paths}
 
 ---
 
@@ -132,7 +134,7 @@ Optional list of env files to load before parsing the Compose configuration.
 
 If omitted, Compose uses the default `.env` behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#env_files Compose#env_files}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#env_files | Compose#env_files}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 Optional list of Compose profiles to enable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#profiles Compose#profiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#profiles | Compose#profiles}
 
 ---
 
@@ -154,7 +156,7 @@ Optional project directory used as the Compose working directory.
 
 If omitted, Compose uses the directory of the first file in `config_paths`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_directory Compose#project_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_directory | Compose#project_directory}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 Optional Compose project name. If omitted, Compose derives the project name the same way as the CLI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_name Compose#project_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_name | Compose#project_name}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 If `true`, remove containers for services that are no longer present in the Compose configuration during apply and destroy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#remove_orphans Compose#remove_orphans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#remove_orphans | Compose#remove_orphans}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 If `true`, wait until services reach the running or healthy state before returning from apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait Compose#wait}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait | Compose#wait}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 Optional duration for `wait`, for example `30s` or `2m`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait_timeout Compose#wait_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait_timeout | Compose#wait_timeout}
 
 ---
 
@@ -779,7 +781,7 @@ The construct id used in the generated config for the Compose to import.
 
 The id of the existing Compose that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1300,7 +1302,7 @@ config_paths: typing.List[str]
 
 One or more Compose file paths, equivalent to repeating the `-f` flag with `docker compose`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#config_paths Compose#config_paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#config_paths | Compose#config_paths}
 
 ---
 
@@ -1316,7 +1318,7 @@ Optional list of env files to load before parsing the Compose configuration.
 
 If omitted, Compose uses the default `.env` behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#env_files Compose#env_files}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#env_files | Compose#env_files}
 
 ---
 
@@ -1330,7 +1332,7 @@ profiles: typing.List[str]
 
 Optional list of Compose profiles to enable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#profiles Compose#profiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#profiles | Compose#profiles}
 
 ---
 
@@ -1346,7 +1348,7 @@ Optional project directory used as the Compose working directory.
 
 If omitted, Compose uses the directory of the first file in `config_paths`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_directory Compose#project_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_directory | Compose#project_directory}
 
 ---
 
@@ -1360,7 +1362,7 @@ project_name: str
 
 Optional Compose project name. If omitted, Compose derives the project name the same way as the CLI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_name Compose#project_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#project_name | Compose#project_name}
 
 ---
 
@@ -1374,7 +1376,7 @@ remove_orphans: bool | IResolvable
 
 If `true`, remove containers for services that are no longer present in the Compose configuration during apply and destroy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#remove_orphans Compose#remove_orphans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#remove_orphans | Compose#remove_orphans}
 
 ---
 
@@ -1388,7 +1390,7 @@ wait: bool | IResolvable
 
 If `true`, wait until services reach the running or healthy state before returning from apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait Compose#wait}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait | Compose#wait}
 
 ---
 
@@ -1402,7 +1404,7 @@ wait_timeout: str
 
 Optional duration for `wait`, for example `30s` or `2m`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait_timeout Compose#wait_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/compose#wait_timeout | Compose#wait_timeout}
 
 ---
 

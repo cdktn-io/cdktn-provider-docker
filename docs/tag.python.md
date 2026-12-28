@@ -4,7 +4,9 @@
 
 ### Tag <a name="Tag" id="@cdktn/provider-docker.tag.Tag"></a>
 
-Represents a {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag docker_tag}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag | docker_tag}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-docker.tag.Tag.Initializer"></a>
 
@@ -41,7 +43,7 @@ tag.Tag(
 | <code><a href="#@cdktn/provider-docker.tag.Tag.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-docker.tag.Tag.Initializer.parameter.sourceImage">source_image</a></code> | <code>str</code> | Name of the source image. |
 | <code><a href="#@cdktn/provider-docker.tag.Tag.Initializer.parameter.targetImage">target_image</a></code> | <code>str</code> | Name of the target image. |
-| <code><a href="#@cdktn/provider-docker.tag.Tag.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id Tag#id}. |
+| <code><a href="#@cdktn/provider-docker.tag.Tag.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id \| Tag#id}. |
 | <code><a href="#@cdktn/provider-docker.tag.Tag.Initializer.parameter.tagTriggers">tag_triggers</a></code> | <code>typing.List[str]</code> | List of values which cause the tag to be (re)created. |
 
 ---
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Name of the source image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#source_image Tag#source_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#source_image | Tag#source_image}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 Name of the target image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#target_image Tag#target_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#target_image | Tag#target_image}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuz
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id Tag#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id | Tag#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -145,7 +147,7 @@ List of values which cause the tag to be (re)created.
 
 This is useful for triggering a new tag when the source image changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#tag_triggers Tag#tag_triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#tag_triggers | Tag#tag_triggers}
 
 ---
 
@@ -695,7 +697,7 @@ The construct id used in the generated config for the Tag to import.
 
 The id of the existing Tag that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1024,7 +1026,7 @@ tag.TagConfig(
 | <code><a href="#@cdktn/provider-docker.tag.TagConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-docker.tag.TagConfig.property.sourceImage">source_image</a></code> | <code>str</code> | Name of the source image. |
 | <code><a href="#@cdktn/provider-docker.tag.TagConfig.property.targetImage">target_image</a></code> | <code>str</code> | Name of the target image. |
-| <code><a href="#@cdktn/provider-docker.tag.TagConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id Tag#id}. |
+| <code><a href="#@cdktn/provider-docker.tag.TagConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id \| Tag#id}. |
 | <code><a href="#@cdktn/provider-docker.tag.TagConfig.property.tagTriggers">tag_triggers</a></code> | <code>typing.List[str]</code> | List of values which cause the tag to be (re)created. |
 
 ---
@@ -1109,7 +1111,7 @@ source_image: str
 
 Name of the source image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#source_image Tag#source_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#source_image | Tag#source_image}
 
 ---
 
@@ -1123,7 +1125,7 @@ target_image: str
 
 Name of the target image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#target_image Tag#target_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#target_image | Tag#target_image}
 
 ---
 
@@ -1135,7 +1137,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id Tag#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#id | Tag#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1154,7 +1156,7 @@ List of values which cause the tag to be (re)created.
 
 This is useful for triggering a new tag when the source image changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#tag_triggers Tag#tag_triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/kreuzwerker/docker/4.7.0/docs/resources/tag#tag_triggers | Tag#tag_triggers}
 
 ---
 
